@@ -1,0 +1,115 @@
+/**
+ * variables.css
+ * Design tokens — colors, typography, spacing, effects.
+ */
+
+:root {
+  /* Typography */
+  --font-display: 'Orbitron', 'Segoe UI', sans-serif;
+  --font-body: 'Inter', 'Segoe UI', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Consolas', monospace;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 2rem;
+  --text-4xl: 2.5rem;
+  --text-5xl: clamp(2.5rem, 5vw, 4rem);
+  --text-hero: clamp(3rem, 8vw, 5.5rem);
+
+  /* Spacing */
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+  --space-3xl: 4rem;
+  --space-section: clamp(4rem, 10vh, 7rem);
+
+  /* Layout */
+  --container-max: 1200px;
+  --nav-height: 72px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-full: 9999px;
+
+  /* Transitions */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --duration-fast: 150ms;
+  --duration-normal: 300ms;
+  --duration-slow: 600ms;
+  --duration-slower: 900ms;
+
+  /* Z-index scale */
+  --z-base: 1;
+  --z-float: 10;
+  --z-nav: 100;
+  --z-modal: 200;
+  --z-loader: 300;
+  --z-cursor: 400;
+
+  /* Scrollbar */
+  --scrollbar-width: 8px;
+}
+
+/* Dark theme (default) */
+:root,
+[data-theme='dark'] {
+  --bg-primary: #050508;
+  --bg-secondary: #0a0a12;
+  --bg-tertiary: #12121f;
+  --bg-glass: rgba(15, 15, 28, 0.55);
+  --bg-glass-strong: rgba(20, 20, 40, 0.75);
+
+  --text-primary: #f0f4ff;
+  --text-secondary: #a8b2d1;
+  --text-muted: #6b7394;
+
+  --accent-cyan: #00f0ff;
+  --accent-magenta: #ff00aa;
+  --accent-purple: #8b5cf6;
+  --accent-blue: #3b82f6;
+
+  --gradient-primary: linear-gradient(135deg, var(--accent-cyan), var(--accent-purple));
+  --gradient-glow: linear-gradient(135deg, rgba(0, 240, 255, 0.4), rgba(139, 92, 246, 0.4));
+  --gradient-hero: radial-gradient(ellipse 80% 50% at 50% -20%, rgba(0, 240, 255, 0.15), transparent),
+    radial-gradient(ellipse 60% 40% at 100% 50%, rgba(255, 0, 170, 0.08), transparent);
+
+  --border-subtle: rgba(255, 255, 255, 0.06);
+  --border-glow: rgba(0, 240, 255, 0.35);
+
+  --shadow-glow: 0 0 40px rgba(0, 240, 255, 0.15);
+  --shadow-card: 0 8px 32px rgba(0, 0, 0, 0.4);
+  --shadow-neon: 0 0 20px rgba(0, 240, 255, 0.3);
+
+  --cursor-color: var(--accent-cyan);
+  --particle-color: rgba(0, 240, 255, 0.6);
+}
+
+/* Light theme */
+[data-theme='light'] {
+  --bg-primary: #f4f6fc;
+  --bg-secondary: #e8ecf8;
+  --bg-tertiary: #dce2f0;
+  --bg-glass: rgba(255, 255, 255, 0.7);
+  --bg-glass-strong: rgba(255, 255, 255, 0.9);
+
+  --text-primary: #0a0a14;
+  --text-secondary: #3d4566;
+  --text-muted: #6b7394;
+
+  --border-subtle: rgba(0, 0, 0, 0.08);
+  --border-glow: rgba(59, 130, 246, 0.4);
+
+  --shadow-glow: 0 0 40px rgba(59, 130, 246, 0.12);
+  --shadow-card: 0 8px 32px rgba(0, 0, 0, 0.08);
+  --shadow-neon: 0 0 20px rgba(59, 130, 246, 0.2);
+
+  --particle-color: rgba(59, 130, 246, 0.4);
+}
